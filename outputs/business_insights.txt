@@ -1,0 +1,5 @@
+1. Total sales are 4,752,521.00, with an average order sale of 23,762.60.
+2. Total profit is 866,745.00, and the most profitable region is East.
+3. The most profitable product category is Electronics.
+4. The top sales region is East, so management can study what works there.
+5. The average customer rating is 2.85 out of 5, which helps measure customer satisfaction.
