@@ -13,7 +13,18 @@ The analysis focuses on sales performance, profitability, customer behavior, reg
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
+  
+## Skills Demonstrated
 
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Business Insights Generation
+- Pandas
+- Matplotlib
+- Seaborn
+- Git & GitHub
+  
 ## Dataset
 
 The dataset contains e-commerce order-level information including:
